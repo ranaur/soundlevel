@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sound Level</string>
+    <string name="permission_title">Microphone access needed</string>
+    <string name="permission_body">Sound Level uses the microphone to measure how loud your surroundings are. Audio is analysed on the device and never recorded or stored.</string>
+    <string name="permission_grant">Grant access</string>
+    <string name="permission_settings">Open settings</string>
+    <string name="stat_min">Min</string>
+    <string name="stat_avg">Avg</string>
+    <string name="stat_max">Max</string>
+    <string name="reset">Reset</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="history_title">Last 30 seconds</string>
+    <string name="disclaimer">Approximate values. Phone microphones are not calibrated, so readings can differ from a professional sound level meter by several dB.</string>
+    <string name="level_quiet">Quiet</string>
+    <string name="level_moderate">Moderate</string>
+    <string name="level_loud">Loud</string>
+    <string name="level_very_loud">Very loud</string>
+    <string name="paused">Paused</string>
+</resources>
